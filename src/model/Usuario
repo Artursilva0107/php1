@@ -1,0 +1,13 @@
+<?php 
+
+class Usuario {
+    private string $nomeDeLogin;
+
+    public function __construct(string $nomeDeLogin) {
+        $this->nomeDeLogin = $nomeDeLogin;
+    }
+
+    public function getNomeDeLogin(): string {
+        return $this->nomeDeLogin;
+    }
+}

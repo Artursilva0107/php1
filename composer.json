@@ -1,0 +1,11 @@
+{
+    "name": "admin/aula1",
+    "type": "project",
+    "license": "mit",
+    "autoload": {
+        "psr-4": {
+            "Admin\\Aula1\\": "src/"
+        }
+    },
+    "require": {}
+}
